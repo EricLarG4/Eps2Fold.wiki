@@ -1,36 +1,98 @@
 # Use of the app
 
-There are three main tabs that can be accessed from the left sidebar: File input, Data plots, and PCA.
+The Eps2Fold allows to visualize the raw and processed data of the reference panel, the resulting PCA, and to supply user data for conformation prediction. The basic use of the application requires very few clicks: the reference data is pre-loaded and the resulting PCA plots displayed by default on the main page. When user data is supplied, the plots are automatically updated without any operation necessary from the user.
 
-All sidebars (hamburger or cogs icon) and sidebar and box contents (arrow heads or minus signs) are collapsible.
+There are four main tabs that can be accessed from the top navigation bar: Home, Data, PCA explorer and UV spectrum calculator
 
-## 1. File input
+The content of the left sidebar changes as a function of the selected tab and is collapsible.
 
-This is where the reference and user files can be loaded, at the top of the sidebar. A reference file is supplied: `data/Reference data.xlsx`, but can be modified or entirely replaced with a custom file provided the table format is preserved.
+## 1. Home tab
 
-An example of user file is also available: `data/User data.xlsx`.
+### 1.1 Main window
 
-![File upload in the sidebar.](README_insertimage_1.png)
+The main window is divided into four tabs: Eps2Fold, CD, UV and User data plots, which contain plots. These plots can be easily customized and exported. Full-screen display can be activated by clicking on the *Expand* button at the bottom right of the plot.
 
-The information and data are displayed in the main window, through a series of tabs. All tables allow filtering, sorting and exporting (copy, .csv, .xlsx).
+<img width="447" height="322" alt="image" src="https://github.com/user-attachments/assets/ea0221c7-0c32-489a-ba62-d91a8f86d3ef" />
 
-## 2. Data plot
+#### 1.1.1 PCA and data plots
 
-Clicking on view plots changes the main window content to the UV-vis, IDS, and CD plots (in individual tabs). The left panel shows the reference data, and the right panel the user one. 
+By default, the main windows displays the PCA and data plots of the Eps2Fold method. The CD counterpart can be visualized by switching to the corresponding tab.
 
-Data **shown on the figures** can be filtered using the corresponding right-sidebars. These filters do not filter-out source data, which will remain included in the PCA analysis. 
+If user data is supplied through the *Data input* section of the left sidebar, prediction will be carried out automatically.
 
-CD and IDS plots can be colored by a number of different parameters, and be shown as individual panels (by oligonucleotide), superimposed spectra, or mean spectra (grouped by the coloring variable). 
+These plots can be customized through two means:
+1. The choice of grouping variable (i.e. the colors applied to data points and spectra), the data normalization and the facetting of data plots, which can be selected in the Plot options of the left sidebar. These changes apply across PCA and data plots.
+2. Cosmetic changes, mostly for export purpose (lines and text size, legend position, etc.), which can be tuned using the options from the right sidebar, collapsed by default. These changes only apply to the figure at hand.
 
-The sidebar contains a number of filters that are applied on the **source** data. Filtered-out data will not be visible in the tables and plots and will be excluded from the PCA analysis.
+<img width="776" height="316" alt="image" src="https://github.com/user-attachments/assets/5a14a557-5e85-4b26-8306-bd7371026a08" />
+*Example of customization of the grouping variable (GBA stacks was selected in the left sidebar) and legend position (now left)*
 
-The choice of IDS normalisation and choice of wavelength range is also performed in this section of the sidebar.
+To export an image, simply right-click on it and save it as a PNG or copy it in the clipboard. Note that, besides the customization options described above, the plots follow dynamically the application theme. If the application follows a dark theme, the plots will have a dark background. To export a white-background plot, simply switch the application to the light mode.
 
-## 3. PCA
+#### 1.1.2 UV plots
 
-Clicking on view PCA displays the results of the PCA analysis for CD alone, IDS alone, or CD+IDS data (in individual tabs). At the bottom of the window, a number of PCA analytics are shown.
+The UV tab display the UV spectra of the reference panel, and of the user, if user data was supplied.
 
-For both the results and the analytics, there are two panels (left and right) that contain the same information, for comparison purposes. 
+<img width="1313" height="1254" alt="image" src="https://github.com/user-attachments/assets/107b37ab-d70b-4f33-b208-2a86919fad0a" />
+
+#### 1.1.3. User data plots
+
+This tab displays the CD and calculated Eps2Fold from data supplied by the user, if any.
+
+<img width="1296" height="1137" alt="image" src="https://github.com/user-attachments/assets/22eff4fe-4891-460b-8681-6089e30cfd4c" />
+
+### 1.2. Sidebar
+
+#### 1.2.1 Data input
+
+This is where the reference and user files can be loaded. 
+
+The reference file can be downloaded from the sidebar, and modified or entirely replaced with a custom file provided the table format is preserved. By default, the reference panel is already loaded.
+
+An example of user file is also available for download and serve as a template.
+
+<img width="232" height="344" alt="image" src="https://github.com/user-attachments/assets/32b09a59-6a90-432b-956f-c2b889ffec40" />
+
+#### 1.2.2. Plot options
+
+This section allows to pick the grouping variable that will be used for PCA and data plots, the data normalization method (no change necessary), and the data plot layout. In particular, one can switch between the panels containing all spectra from a group ("Group panels") or oligonucleotide separately ("Oligo panels").
+
+It is also possible to change the wavelength range of the input data. This is not advised.
+
+#### 1.2.3. Data filters
+
+Here, the data can be filtered by any of the available grouping variables. This is only useful when exploring PCA with new reference data.
+
+#### 1.2.4. User data
+
+User data can also be filtered by Oligonucleotide name. 
+
+The choice of layout of the user data plots (one oligonucleotide per panel, or superimposed) can be selected here.
+
+#### 1.2.5. PCA
+
+The PCA section contains PCA-related settings. 
+
+The *Scale to unit variance* is important as it may provide slightly better results in some cases.
+
+#### 1.2.6. Theming
+
+The theming section allows to select the application theme. All themes have a light or dark default, but the user can switch between light and dark modes for any themes by clicking on the 🌞/🌔 toggle on the right hand side of the top navigation bar.
+
+<img width="256" height="67" alt="image" src="https://github.com/user-attachments/assets/cbe64c50-d636-460b-b41a-0e813eda8cc8" />
+
+## 2. Data
+
+The *Data* tab contains all raw and processed data in table format, for both the reference panel and user data, where relevant.
+All tables can be filtered, sorted, copied in the clipboard, and exported in csv or Excel file formats.
+This is useful for post-processing of the data and figure preparation, outside of the program.
+
+<img width="1494" height="900" alt="image" src="https://github.com/user-attachments/assets/e6e3a47d-ab80-4424-8556-01d71c95a49c" />
+*Example of the oligonucleotide table from the reference dataset, filtered to only show hybrid topologies, and sorted by increasing number of nucleotides.*
+
+## 3. PCA explorer
+
+The *PCA explorer* tab allows to play with the PCA parameters (see 1.2.5)
 
 ### 3.1. Results
 
