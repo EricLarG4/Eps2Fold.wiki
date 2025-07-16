@@ -34,13 +34,13 @@ To export an image, simply right-click on it and save it as a PNG or copy it in 
 
 The UV tab display the UV spectra of the reference panel, and of the user, if user data was supplied.
 
-<img width="1313" height="1254" alt="image" src="https://github.com/user-attachments/assets/107b37ab-d70b-4f33-b208-2a86919fad0a" />
+<img width="730" height="697" alt="image" src="https://github.com/user-attachments/assets/107b37ab-d70b-4f33-b208-2a86919fad0a" />
 
 #### 1.1.3. User data plots
 
 This tab displays the CD and calculated Eps2Fold from data supplied by the user, if any.
 
-<img width="1296" height="1137" alt="image" src="https://github.com/user-attachments/assets/22eff4fe-4891-460b-8681-6089e30cfd4c" />
+<img width="648" height="568,5" alt="image" src="https://github.com/user-attachments/assets/22eff4fe-4891-460b-8681-6089e30cfd4c" />
 
 ### 1.2. Sidebar
 
@@ -76,6 +76,9 @@ The PCA section contains PCA-related settings.
 
 The *Scale to unit variance* is important as it may provide slightly better results in some cases.
 
+By default, the first two dimensions will be plotted, but the user can explore others with the *Dimensions to plot* selection menu. 
+Only 3 dimensions are computed initially; this can be increased with the *PCA dimensions to compute* slider.
+
 #### 1.2.6. Theming
 
 The theming section allows to select the application theme. All themes have a light or dark default, but the user can switch between light and dark modes for any themes by clicking on the 🌞/🌔 toggle on the right hand side of the top navigation bar.
@@ -88,28 +91,36 @@ The *Data* tab contains all raw and processed data in table format, for both the
 All tables can be filtered, sorted, copied in the clipboard, and exported in csv or Excel file formats.
 This is useful for post-processing of the data and figure preparation, outside of the program.
 
-<img width="1494" height="900" alt="image" src="https://github.com/user-attachments/assets/e6e3a47d-ab80-4424-8556-01d71c95a49c" />
+<img width="747" height="450" alt="image" src="https://github.com/user-attachments/assets/e6e3a47d-ab80-4424-8556-01d71c95a49c" />
 
 *Example of the oligonucleotide table from the reference dataset, filtered to only show hybrid topologies, and sorted by increasing number of nucleotides.*
 
 ## 3. PCA explorer
 
-The *PCA explorer* tab allows to play with the PCA parameters (see 1.2.5)
+The *PCA explorer* tab allows to play with the PCA parameters (see 1.2.5) and visualize the associated diagnostics.
 
-### 3.1. Results
+1. Factor map, showing the contribution of the signal at each wavelength in each of the selected dimensions
+2. Correlation circle: Shows the correlation between original variables and principal components and helps interpret the meaning of the components. Vectors represent variables. Their direction and length indicate how well they are represented. Arrows close to the circle’s edge are well represented by the components.
+3. Variable contributions: vectors in the Cartesian coordinates onto which the data was projected. Shows which wavelength contributes in which region of the PCA plot. This is useful to understand why a given spectral signature results in a data point with specific coordinates in the PCA plot.
+4. Total sum within squares and gap statistics are used to determine the optimal number of clusters.
 
-Individual coordinates tabs show the results for the reference set alone, and the predictions tabs include the user data. 
+Data tables are also displayed for information and export.
 
-Colors and shapes of data points can be customized. Whenever identical, polygons will be drawn to define areas in which oligonucleotides share similar spectral properties. Choices include numerous structural properties as well as the result of k-means clustering. The number of k-means center and the algorithm can be changed in the left sidebar.
+### 4. UV spectrum calculator
 
-The dimensions to display can be selected in the right sidebar. 3D plots require three dimensions, obviously. 2D plots will only consider the first two dimensions in the list, if more than two have been selected. The total number of retained dimensions can be changed in the left sidebar.
+This offers a standalone application to generate theoretical absorbance spectra of oligonucleotides, and provides extinction coefficients at the desired wavelength (defaults at 260 nm).
 
-In the case of CD+IDS data, it is strongly recommended to scale data to variance (left sidebar).
+To use, simply change the sequence in the table: double-click on it and type or paste your sequence.
 
-### 3.2. Analytics
+To get results for several oligonucleotides at once, click on the add oligonucleotide button in the sidebar as many times as necessary and modify the sequences. 
 
-The scree plots shows the contribution of each dimension to the total variance. 
-The factor map highlights the wavelengths at which each dimension contributes relative to others. 
-The correlation circle is an indicator of the capability of the selected dimensions to properly account for the variables (the closer to 1, i.e. the edge of the circle, the better).
-The fourth tab show the variable contributions in the selected dimensions.
-The total within sum of square and gap statistic are two ways to assess the optimal number of clusters.
+To change the wavelength at which the extinction coefficient are given in the table and the plot, use the slider in the sidebar.
+
+<img width="1015" height="1196" alt="image" src="https://github.com/user-attachments/assets/5fb1ebb2-7679-45d0-96f6-719d7ec43f9c" />
+
+*Example of calculation for four oligonucleotides*
+
+
+
+
+
