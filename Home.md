@@ -25,6 +25,7 @@ These plots can be customized through two means:
 2. Cosmetic changes, mostly for export purpose (lines and text size, legend position, etc.), which can be tuned using the options from the right sidebar, collapsed by default. These changes only apply to the figure at hand.
 
 <img width="776" height="316" alt="image" src="https://github.com/user-attachments/assets/5a14a557-5e85-4b26-8306-bd7371026a08" />
+
 *Example of customization of the grouping variable (GBA stacks was selected in the left sidebar) and legend position (now left)*
 
 To export an image, simply right-click on it and save it as a PNG or copy it in the clipboard. Note that, besides the customization options described above, the plots follow dynamically the application theme. If the application follows a dark theme, the plots will have a dark background. To export a white-background plot, simply switch the application to the light mode.
@@ -88,6 +89,7 @@ All tables can be filtered, sorted, copied in the clipboard, and exported in csv
 This is useful for post-processing of the data and figure preparation, outside of the program.
 
 <img width="1494" height="900" alt="image" src="https://github.com/user-attachments/assets/e6e3a47d-ab80-4424-8556-01d71c95a49c" />
+
 *Example of the oligonucleotide table from the reference dataset, filtered to only show hybrid topologies, and sorted by increasing number of nucleotides.*
 
 ## 3. PCA explorer
