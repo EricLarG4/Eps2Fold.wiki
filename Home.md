@@ -2,7 +2,7 @@
 
 The Eps2Fold allows to visualize the raw and processed data of the reference panel, the resulting PCA, and to supply user data for conformation prediction. The basic use of the application requires very few clicks: the reference data is pre-loaded and the resulting PCA plots displayed by default on the main page. When user data is supplied, the plots are automatically updated without any operation necessary from the user.
 
-There are four main tabs that can be accessed from the top navigation bar: Home, Data, PCA explorer and UV spectrum calculator
+There are four main tabs that can be accessed from the top navigation bar: [Home](https://github.com/EricLarG4/Eps2Fold/wiki#1-home-tab), [Data](https://github.com/EricLarG4/Eps2Fold/wiki#2-data), [PCA explorer](https://github.com/EricLarG4/Eps2Fold/wiki#3-pca-explorer) and [UV spectrum calculator](https://github.com/EricLarG4/Eps2Fold/wiki#4-uv-spectrum-calculator).
 
 The content of the left sidebar changes as a function of the selected tab and is collapsible.
 
@@ -18,21 +18,21 @@ The main window is divided into four tabs: Eps2Fold, CD, UV and User data plots,
 
 By default, the main windows displays the PCA and data plots of the Eps2Fold method. The CD counterpart can be visualized by switching to the corresponding tab.
 
-If user data is supplied through the *Data input* section of the left sidebar, prediction will be carried out automatically.
+If user data is supplied through the [Data input](https://github.com/EricLarG4/Eps2Fold/wiki#121-data-input) section of the left sidebar, prediction will be carried out automatically.
 
 These plots can be customized through two means:
-1. The choice of grouping variable (i.e. the colors applied to data points and spectra), the data normalization and the facetting of data plots, which can be selected in the Plot options of the left sidebar. These changes apply across PCA and data plots.
+1. The choice of grouping variable (i.e. the colors applied to data points and spectra), the data normalization and the faceting of data plots, which can be selected in the [Plot options](https://github.com/EricLarG4/Eps2Fold/wiki#122-plot-options) of the left sidebar. These changes apply across PCA and data plots.
 2. Cosmetic changes, mostly for export purpose (lines and text size, legend position, etc.), which can be tuned using the options from the right sidebar, collapsed by default. These changes only apply to the figure at hand.
 
 <img width="776" height="316" alt="image" src="https://github.com/user-attachments/assets/5a14a557-5e85-4b26-8306-bd7371026a08" />
 
 *Example of customization of the grouping variable (GBA stacks was selected in the left sidebar) and legend position (now left)*
 
-To export an image, simply right-click on it and save it as a PNG or copy it in the clipboard. Note that, besides the customization options described above, the plots follow dynamically the application theme. If the application follows a dark theme, the plots will have a dark background. To export a white-background plot, simply switch the application to the light mode.
+To export an image, simply right-click on it and save it as a PNG or copy it in the clipboard. Note that, besides the customization options described above, the plots follow dynamically the application theme. If the application follows a dark theme, the plots will have a dark background. To export a white-background plot, simply [switch the application to the light mode](https://github.com/EricLarG4/Eps2Fold/wiki#126-theming).
 
 #### 1.1.2 UV plots
 
-The UV tab display the UV spectra of the reference panel, and of the user, if user data was supplied.
+The UV tab display the UV spectra of the reference panel, and of the user, if [user data was supplied](https://github.com/EricLarG4/Eps2Fold/wiki#121-data-input).
 
 <img width="730" height="697" alt="image" src="https://github.com/user-attachments/assets/107b37ab-d70b-4f33-b208-2a86919fad0a" />
 
@@ -51,6 +51,8 @@ This is where the reference and user files can be loaded.
 The reference file can be downloaded from the sidebar, and modified or entirely replaced with a custom file provided the table format is preserved. By default, the reference panel is already loaded.
 
 An example of user file is also available for download and serve as a template.
+
+To upload a user data file, click on the corresponding browse button, then select your file. After a few seconds, an updated PCA plot should appear.
 
 <img width="232" height="344" alt="image" src="https://github.com/user-attachments/assets/32b09a59-6a90-432b-956f-c2b889ffec40" />
 
@@ -97,7 +99,7 @@ This is useful for post-processing of the data and figure preparation, outside o
 
 ## 3. PCA explorer
 
-The *PCA explorer* tab allows to play with the PCA parameters (see 1.2.5) and visualize the associated diagnostics.
+The *PCA explorer* tab allows to play with the PCA parameters (see [1.2.5](https://github.com/EricLarG4/Eps2Fold/wiki#125-pca)) and visualize the associated diagnostics.
 
 1. Factor map, showing the contribution of the signal at each wavelength in each of the selected dimensions
 2. Correlation circle: Shows the correlation between original variables and principal components and helps interpret the meaning of the components. Vectors represent variables. Their direction and length indicate how well they are represented. Arrows close to the circle’s edge are well represented by the components.
